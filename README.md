@@ -1,29 +1,25 @@
 # Enterprise Workflow Management Platform
 
-A generalized architecture case study of a configurable enterprise workflow platform.
+A documentation-first portfolio project presenting generalized architectural concepts for a workflow management platform.
 
-This repository presents architectural concepts, engineering decisions, and platform design approaches for workflow management systems. All technical content has been generalized from professional engineering experience and intentionally excludes proprietary implementation details.
+The project focuses on software architecture, platform engineering, and modular system design. All technical content has been generalized from professional engineering experience and intentionally excludes proprietary implementation details.
 
 ---
 
 ## Architecture
 
-The platform adopts a modular, data-driven architecture that separates workflow configuration from application logic.
+The project explores a modular workflow architecture that separates application behavior, configuration, and platform services into independent components.
 
-Workflow definitions, execution processes, and operational management are designed to be configurable, allowing the platform to support evolving business requirements while maintaining a clear separation of responsibilities.
-
-The architecture also incorporates operational auditing and historical record management to support long-term system maintenance.
-
-
+The design emphasizes maintainability, modularity, and extensibility while demonstrating generalized workflow-oriented architectural concepts.
 
 ---
 
 ## Engineering Highlights
 
 * Data-driven Workflow Architecture
-* Configurable Workflow Management
+* Workflow Configuration
 * RESTful Service Design
-* Operational Auditing
+* Auditability
 * Historical Record Management
 * Modular Platform Architecture
 * Long-term Maintainability
@@ -52,8 +48,8 @@ Data-driven Workflow · Modular Architecture · Authorization · Auditability
 
 ## Repository Scope
 
-This repository is a generalized architecture case study intended to demonstrate software architecture, engineering design, and platform-oriented thinking.
+This repository is a documentation-first portfolio project intended to demonstrate generalized software architecture, engineering concepts, and platform-oriented design.
 
-It does not represent a production system or the complete implementation of any organization.
+It does not represent the actual implementation of any organization.
 
 To protect confidentiality, this repository intentionally excludes proprietary source code, internal identifiers, client information, business rules, production configurations, API specifications, database schemas, deployment details, logs, screenshots, credentials, and other confidential assets.
