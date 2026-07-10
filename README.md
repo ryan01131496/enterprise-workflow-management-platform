@@ -1,20 +1,18 @@
 # Enterprise Workflow Management Platform
 
-A documentation-first portfolio project demonstrating the architecture and design of a configurable enterprise workflow management platform.
+A generalized architecture case study of a configurable enterprise workflow platform.
 
-The platform illustrates how workflow definitions, execution processes, and operational management can be driven by data rather than hardcoded application logic. It focuses on software architecture, workflow design, and engineering practices without exposing proprietary implementation details.
+This repository presents architectural concepts, engineering decisions, and platform design approaches for workflow management systems. All technical content has been generalized from professional engineering experience and intentionally excludes proprietary implementation details.
 
 ---
 
 ## Architecture
 
-The platform adopts a data-driven workflow architecture.
+The platform adopts a modular, data-driven architecture that separates workflow configuration from application logic.
 
-* Workflow definitions are managed through configuration.
-* RESTful APIs coordinate workflow execution and management.
-* Audit logs provide operational traceability.
-* Historical records support execution tracking and analysis.
-* Role-based access control protects administrative operations.
+Workflow definitions, execution processes, and operational management are designed to be configurable, allowing the platform to support evolving business requirements while maintaining a clear separation of responsibilities.
+
+The architecture also incorporates operational auditing and historical record management to support long-term system maintenance.
 
 
 
@@ -22,13 +20,13 @@ The platform adopts a data-driven workflow architecture.
 
 ## Engineering Highlights
 
-* Data-driven workflow architecture
-* Configurable workflow management
-* RESTful API design
-* Audit logging
-* Historical record management
-* SQL query optimization
-* Modular platform design
+* Data-driven Workflow Architecture
+* Configurable Workflow Management
+* RESTful Service Design
+* Operational Auditing
+* Historical Record Management
+* Modular Platform Architecture
+* Long-term Maintainability
 
 ---
 
@@ -36,7 +34,7 @@ The platform adopts a data-driven workflow architecture.
 
 **Backend**
 
-Java · Spring Boot · Spring Security · JPA · RESTful API
+Java · Spring Boot · RESTful API
 
 **Frontend**
 
@@ -44,16 +42,18 @@ Vue 3 · TypeScript · Pinia · Vue Router
 
 **Database**
 
-Microsoft SQL Server
+Relational Database
 
 **Architecture**
 
-Data-driven Workflow · RBAC · Session Authentication · Audit Logging
+Data-driven Workflow · Modular Architecture · Authorization · Auditability
 
 ---
 
 ## Repository Scope
 
-This repository focuses on software engineering concepts, workflow architecture, and design decisions.
+This repository is a generalized architecture case study intended to demonstrate software architecture, engineering design, and platform-oriented thinking.
 
-It does not include proprietary source code, production configurations, client information, internal documentation, or other confidential assets.
+It does not represent a production system or the complete implementation of any organization.
+
+To protect confidentiality, this repository intentionally excludes proprietary source code, internal identifiers, client information, business rules, production configurations, API specifications, database schemas, deployment details, logs, screenshots, credentials, and other confidential assets.
