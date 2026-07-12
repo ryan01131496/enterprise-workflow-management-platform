@@ -16,13 +16,13 @@ The design emphasizes maintainability, modularity, and extensibility while demon
 
 ## Engineering Highlights
 
-* Data-driven Workflow Architecture
-* Workflow Configuration
-* RESTful Service Design
-* Auditability
-* Historical Record Management
-* Modular Platform Architecture
-* Long-term Maintainability
+- Data-driven Workflow Architecture
+- Workflow Configuration
+- RESTful Service Design
+- Auditability
+- Historical Record Management
+- Modular Platform Architecture
+- Long-term Maintainability
 
 ---
 
