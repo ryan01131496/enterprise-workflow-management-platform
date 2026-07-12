@@ -30,7 +30,7 @@ The design emphasizes maintainability, modularity, and extensibility while demon
 
 **Backend**
 
-Java · Spring Boot · RESTful API
+Java · Spring Boot · Spring Security · RESTful API
 
 **Frontend**
 
