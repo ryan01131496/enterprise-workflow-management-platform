@@ -38,7 +38,7 @@ Vue 3 · TypeScript · Pinia · Vue Router
 
 **Database**
 
-Relational Database
+Microsoft SQL Server
 
 **Architecture**
 
